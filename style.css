@@ -1,0 +1,39 @@
+body{
+    background: black;
+}
+div{
+    width: 100px;
+    height: 100px;
+    animation:square 4s 2s 5 alternate both;
+}
+@keyframes square{
+    0%{
+     background: rgb(185, 63, 63);
+   }
+   25%{
+     background: rgb(186, 82, 117);
+     translate: 0 800px;
+     rotate: 90deg;
+   }
+   50%{
+     background: rgb(41, 41, 151);
+     translate: 800px 800px;
+     rotate: 180deg;
+   }
+   75%{
+     background: rgb(66, 209, 114);
+     translate: 800px 0;
+     rotate: 250deg;
+   }
+   100%{
+     background:rgb(207, 99, 96) ;
+     rotate: 320deg;
+   } 
+}
+p{
+      color: aliceblue;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+}   
